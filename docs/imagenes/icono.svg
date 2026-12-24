@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+    <rect width="64" height="64" rx="14" fill="#2c2525" />
+    <mask id="m"><rect width="64" height="64" fill="#fff" /><circle cx="35.5" cy="27.5" r="14.5" fill="#000" /></mask>
+    <circle cx="27" cy="32" r="18" fill="#f6a85c" mask="url(#m)" />
+    <rect x="48.6" y="18" width="4.8" height="28" rx="1.2" fill="#f5ece6" />
+</svg>

@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            http-equiv="Content-Security-Policy"
+            content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+        <meta name="referrer" content="strict-origin-when-cross-origin" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Moon Code · Editor de código nativo para Windows</title>
+        <meta
+            name="description"
+            content="Editor de código gratis para Windows, escrito en Rust: varios cursores, 203 lenguajes, terminal y Git a la vista en un solo archivo. Versión temprana." />
+        <meta name="theme-color" content="#211c1c" />
+        <link rel="canonical" href="https://max-power-7.github.io/moon-code-descargas/" />
+        <link rel="icon" href="/moon-code-descargas/imagenes/icono.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="/moon-code-descargas/imagenes/icono-180.png" />
+        <!-- Vista previa al compartir (en el HTML inicial: los rastreadores no ejecutan JavaScript). -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Moon Code" />
+        <meta property="og:locale" content="es_LA" />
+        <meta property="og:title" content="Moon Code: Editor de código nativo para Windows" />
+        <meta
+            property="og:description"
+            content="Editor de código gratis para Windows, escrito en Rust: varios cursores, 203 lenguajes, terminal y Git a la vista en un solo archivo. Versión temprana." />
+        <meta property="og:url" content="https://max-power-7.github.io/moon-code-descargas/" />
+        <meta property="og:image" content="https://max-power-7.github.io/moon-code-descargas/imagenes/og.jpg" />
+        <meta
+            property="og:image:secure_url"
+            content="https://max-power-7.github.io/moon-code-descargas/imagenes/og.jpg" />
+        <meta property="og:image:type" content="image/jpeg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Una luna naranja hecha de letras junto a un cursor de texto" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Moon Code: Editor de código nativo para Windows" />
+        <meta
+            name="twitter:description"
+            content="Editor de código gratis para Windows, escrito en Rust: varios cursores, 203 lenguajes, terminal y Git a la vista en un solo archivo. Versión temprana." />
+        <meta name="twitter:image" content="https://max-power-7.github.io/moon-code-descargas/imagenes/og.jpg" />
+        <link rel="preload" href="/moon-code-descargas/fuentes/recursive.woff2" as="font" type="font/woff2" crossorigin />
+        <link rel="stylesheet" href="/moon-code-descargas/temas.css?v=c82dad7b" />
+        <link rel="stylesheet" href="/moon-code-descargas/landing.css?v=c82dad7b" />
+        <script src="/moon-code-descargas/tema.js?v=c82dad7b"></script>
+        <script src="/moon-code-descargas/sonido.js?v=c82dad7b" defer></script>
+        <script src="/moon-code-descargas/editor.js?v=c82dad7b" defer></script>
+        <script src="/moon-code-descargas/landing.js?v=c82dad7b" defer></script>
+        <script src="/moon-code-descargas/luna.js?v=c82dad7b" defer></script>
+        <script src="/moon-code-descargas/vida.js?v=c82dad7b" defer></script>
+    </head>
+    <body>
+        <a class="saltar" href="#contenido">Saltar al contenido</a>
+        <header class="barra">
+            <a class="marca" href="#contenido"
+                ><img src="/moon-code-descargas/imagenes/icono.svg" width="28" height="28" alt="" />Moon Code</a
+            >
+            <nav aria-label="Principal">
+                <a href="#hace">Qué hace</a>
+                <a href="#temas">Temas</a>
+                <a href="#velocidad">Velocidad</a>
+                <a href="#falta">Qué falta</a>
+                <a class="barra__bajar" href="#descargar">Descargar</a>
+            </nav>
+        </header>
+
+        <div class="numeros" aria-hidden="true"></div>
+        <canvas class="minimapa" aria-hidden="true"></canvas>
+
+        <main id="contenido">
+            <section class="portada" data-nombre="Inicio">
+                <canvas class="luna" id="luna" aria-hidden="true"></canvas>
+                <div class="portada__texto">
+                    <h1>Moon <span class="ultima">Code</span></h1>
+                    <p class="lema">
+                        Un editor de código gratis para Windows, escrito en Rust. Es un solo archivo de 13 MB y no
+                        necesita instalación.
+                    </p>
+                    <p class="acciones">
+                        <a
+                            class="boton"
+                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/download/v0.1.1/MoonCode.exe"
+                            >Descargar para Windows</a
+                        >
+                        <span class="detalle">Versión 0.1.1, temprana: <a href="#falta">mira lo que falta</a></span>
+                    </p>
+                </div>
+                <div class="hoja" id="hoja">
+                    <p class="hoja__aviso" id="hoja-aviso">Escribe aquí. Cada letra sube a la luna.</p>
+                    <pre class="hoja__codigo">
+const luna = nueva();
+while (escribes) {
+    luna.crece(letra);
+}
+if (luna.llena) {
+    aullar(luna);
+}</pre>
+                </div>
+            </section>
+
+            <section class="tramo" id="hace" data-nombre="Qué hace">
+                <h2>Abre una carpeta y empieza</h2>
+                <div class="cuerpo">
+                    <p class="entrada">
+                        Ya están puestos los colores, la terminal y los cambios de Git. Si tienes VSCode, la primera vez
+                        trae tu letra, tu tema y tus atajos.
+                    </p>
+                    <div class="visor">
+                        <figure id="vista-editor">
+                            <img
+                                src="/moon-code-descargas/imagenes/editor.webp"
+                                width="1360"
+                                height="820"
+                                alt="Un componente de React con comentarios destacados, sangrías de colores, el árbol de archivos y la terminal abajo" />
+                            <figcaption>
+                                <b>Código, archivos y terminal.</b> Las marcas del margen son las líneas que cambiaste.
+                                La terminal abre Git Bash, PowerShell o cmd.
+                            </figcaption>
+                        </figure>
+                        <figure id="vista-cursores">
+                            <img
+                                src="/moon-code-descargas/imagenes/cursores.webp"
+                                width="1360"
+                                height="820"
+                                loading="lazy"
+                                alt="Cuatro apariciones de la palabra total elegidas a la vez" />
+                            <figcaption>
+                                <b>Varios cursores.</b> <kbd>Ctrl</kbd> <kbd>D</kbd> suma la siguiente palabra igual y
+                                <kbd>Alt</kbd> con un clic pone otro cursor donde quieras.
+                            </figcaption>
+                        </figure>
+                        <figure id="vista-buscar">
+                            <img
+                                src="/moon-code-descargas/imagenes/buscar.webp"
+                                width="1360"
+                                height="820"
+                                loading="lazy"
+                                alt="La búsqueda de producto con 21 resultados en cuatro archivos" />
+                            <figcaption>
+                                <b>Búsqueda en todo el proyecto.</b> Respeta tu <code>.gitignore</code>. Con
+                                <kbd>Ctrl</kbd> <kbd>P</kbd> vas a un archivo escribiendo solo algunas de sus letras.
+                            </figcaption>
+                        </figure>
+                        <figure id="vista-markdown">
+                            <img
+                                src="/moon-code-descargas/imagenes/markdown.webp"
+                                width="1360"
+                                height="820"
+                                loading="lazy"
+                                alt="Un README en Markdown y su vista previa al costado, con el tema claro Papel" />
+                            <figcaption>
+                                <b>Markdown y paneles.</b> La vista previa queda al costado. Arrastra cualquier pestaña
+                                a un borde para dividir la ventana.
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <dl class="datos">
+                        <div>
+                            <dt>203 lenguajes con color</dt>
+                            <dd>De Rust y Python a Astro, TSX y Handlebars.</dd>
+                        </div>
+                        <div>
+                            <dt>Varias carpetas a la vez</dt>
+                            <dd>Cada una con su rama y sus archivos cambiados.</dd>
+                        </div>
+                        <div>
+                            <dt>Nada se pierde al cerrar</dt>
+                            <dd>Vuelven tus pestañas y paneles, también los textos sin guardar.</dd>
+                        </div>
+                        <div>
+                            <dt>Tus atajos</dt>
+                            <dd>Los de fábrica son los de VSCode y se cambian en Ajustes.</dd>
+                        </div>
+                    </dl>
+                </div>
+            </section>
+
+            <section class="tramo" id="temas" data-nombre="Temas">
+                <h2>Veinte lunas, veinte temas</h2>
+                <div class="cuerpo">
+                    <p class="entrada">
+                        Son los temas del editor, con sus mismos colores. Toca una luna y esta página se pone ese tema.
+                    </p>
+                    <div class="lunas" role="group" aria-label="Temas">
+                        <button
+                            type="button"
+                            class="tema muestra-noche"
+                            data-tema="noche"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A29.7 30 0 0 1 32 2Z" class="tema__luz" /></svg
+                            ><span>Noche lunar</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-medianoche"
+                            data-tema="medianoche"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A28.7 30 0 0 1 32 2Z" class="tema__luz" /></svg
+                            ><span>Medianoche</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-eclipse"
+                            data-tema="eclipse"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A27.0 30 0 0 1 32 2Z" class="tema__luz" /></svg
+                            ><span>Eclipse</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-grafito"
+                            data-tema="grafito"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A24.8 30 0 0 1 32 2Z" class="tema__luz" /></svg
+                            ><span>Grafito</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-pizarra"
+                            data-tema="pizarra"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A22.0 30 0 0 1 32 2Z" class="tema__luz" /></svg
+                            ><span>Pizarra</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-nebulosa"
+                            data-tema="nebulosa"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A18.7 30 0 0 1 32 2Z" class="tema__luz" /></svg
+                            ><span>Nebulosa</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-ristretto"
+                            data-tema="ristretto"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A15.0 30 0 0 1 32 2Z" class="tema__luz" /></svg
+                            ><span>Ristretto</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-ambar"
+                            data-tema="ambar"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A11.0 30 0 0 1 32 2Z" class="tema__luz" /></svg
+                            ><span>Ámbar nocturno</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-cobre"
+                            data-tema="cobre"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A6.7 30 0 0 1 32 2Z" class="tema__luz" /></svg
+                            ><span>Cobre</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-abismo"
+                            data-tema="abismo"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A2.2 30 0 0 1 32 2Z" class="tema__luz" /></svg
+                            ><span>Abismo</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-indigo"
+                            data-tema="indigo"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A2.2 30 0 0 0 32 2Z" class="tema__luz" /></svg
+                            ><span>Índigo</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-volcan"
+                            data-tema="volcan"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A6.7 30 0 0 0 32 2Z" class="tema__luz" /></svg
+                            ><span>Volcán</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-tormenta"
+                            data-tema="tormenta"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A11.0 30 0 0 0 32 2Z" class="tema__luz" /></svg
+                            ><span>Tormenta</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-ceniza"
+                            data-tema="ceniza"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A15.0 30 0 0 0 32 2Z" class="tema__luz" /></svg
+                            ><span>Ceniza</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-crepusculo"
+                            data-tema="crepusculo"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A18.7 30 0 0 0 32 2Z" class="tema__luz" /></svg
+                            ><span>Crepúsculo</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-hielonegro"
+                            data-tema="hielonegro"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A22.0 30 0 0 0 32 2Z" class="tema__luz" /></svg
+                            ><span>Hielo negro</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-altocontraste"
+                            data-tema="altocontraste"
+                            data-claro="false"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A24.8 30 0 0 0 32 2Z" class="tema__luz" /></svg
+                            ><span>Alto contraste</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-dia"
+                            data-tema="dia"
+                            data-claro="true"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A27.0 30 0 0 0 32 2Z" class="tema__luz" /></svg
+                            ><span>Día</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-papel"
+                            data-tema="papel"
+                            data-claro="true"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A28.7 30 0 0 0 32 2Z" class="tema__luz" /></svg
+                            ><span>Papel</span></button
+                        ><button
+                            type="button"
+                            class="tema muestra-niebla"
+                            data-tema="niebla"
+                            data-claro="true"
+                            aria-pressed="false">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A29.7 30 0 0 0 32 2Z" class="tema__luz" /></svg
+                            ><span>Niebla</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="tramo" id="velocidad" data-nombre="Velocidad">
+                <h2>Escribir una letra toma 3 milésimas</h2>
+                <div class="cuerpo">
+                    <p class="entrada">
+                        Una pantalla común dibuja un cuadro cada 16,7 milésimas de segundo: ese es el ancho de cada
+                        barra. Lo lleno es lo que tarda el editor en procesar una letra; el tramo tenue, su peor
+                        momento.
+                    </p>
+                    <div class="medidas">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Archivo</th>
+                                    <th scope="col">Un cuadro de pantalla</th>
+                                    <th scope="col">Típico</th>
+                                    <th scope="col">Peor</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Python<small>936 líneas</small></th>
+                                    <td class="cuadro">
+                                        <svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">
+                                            <rect width="100" height="10" class="barra__cuadro" />
+                                            <rect width="45.51" height="10" class="barra__peor" />
+                                            <rect width="11.38" height="10" class="barra__tipico" />
+                                        </svg>
+                                    </td>
+                                    <td>1,9 ms</td>
+                                    <td>7,6 ms</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Componente TSX<small>2.931 líneas</small></th>
+                                    <td class="cuadro">
+                                        <svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">
+                                            <rect width="100" height="10" class="barra__cuadro" />
+                                            <rect width="37.13" height="10" class="barra__peor" />
+                                            <rect width="16.77" height="10" class="barra__tipico" />
+                                        </svg>
+                                    </td>
+                                    <td>2,8 ms</td>
+                                    <td>6,2 ms</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">YAML<small>12.500 líneas</small></th>
+                                    <td class="cuadro">
+                                        <svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">
+                                            <rect width="100" height="10" class="barra__cuadro" />
+                                            <rect width="37.13" height="10" class="barra__peor" />
+                                            <rect width="14.37" height="10" class="barra__tipico" />
+                                        </svg>
+                                    </td>
+                                    <td>2,4 ms</td>
+                                    <td>6,2 ms</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">TSX enorme<small>102.584 líneas</small></th>
+                                    <td class="cuadro">
+                                        <svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true">
+                                            <rect width="100" height="10" class="barra__cuadro" />
+                                            <rect width="51.50" height="10" class="barra__peor" />
+                                            <rect width="11.98" height="10" class="barra__tipico" />
+                                        </svg>
+                                    </td>
+                                    <td>2,0 ms</td>
+                                    <td>8,6 ms</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="nota">
+                        Medido el 24 de diciembre de 2026 en una sola PC, con 95 letras seguidas por archivo. No incluye
+                        lo que tardan el teclado y la pantalla. Con un proyecto y la terminal abiertos, el editor usa
+                        102 MB de memoria.
+                    </p>
+                </div>
+            </section>
+
+            <section class="tramo" id="falta" data-nombre="Qué falta">
+                <h2>Lo que todavía no hace</h2>
+                <div class="cuerpo">
+                    <p class="entrada">
+                        Es un prototipo que ya se puede usar, no un reemplazo de VSCode. Este es el plan, sin fechas.
+                    </p>
+                    <ol class="etapas">
+                        <li class="hecha">
+                            <h3>Editar</h3>
+                            <p>Motor de texto, colores, carpetas, búsqueda, paneles y terminal.</p>
+                            <span>Lista, en la 0.1.1</span>
+                        </li>
+                        <li>
+                            <h3>Entender el código</h3>
+                            <p>
+                                Autocompletado, errores, Prettier al guardar, reemplazar en todos los archivos y Git
+                                básico.
+                            </p>
+                            <span>Sigue</span>
+                        </li>
+                        <li>
+                            <h3>Leer la historia</h3>
+                            <p>Quién cambió cada línea, conflictos y gráfico de ramas.</p>
+                            <span>Después</span>
+                        </li>
+                        <li>
+                            <h3>Sumar herramientas</h3>
+                            <p>
+                                Bases de datos con
+                                <a href="https://max-power-7.github.io/moon-database-client-releases/"
+                                    >Moon Database Client</a
+                                >, Flutter y depurador de Python.
+                            </p>
+                            <span>Al final</span>
+                        </li>
+                    </ol>
+                    <p class="nota">
+                        No están en el plan las extensiones de terceros, el trabajo remoto ni una IA propia.
+                    </p>
+                </div>
+            </section>
+
+            <section class="tramo" id="preguntas" data-nombre="Preguntas">
+                <h2>Preguntas</h2>
+                <div class="cuerpo">
+                    <details>
+                        <summary>¿Es seguro abrirlo?</summary>
+                        <p>
+                            El archivo todavía no lleva firma digital, por eso Windows avisa la primera vez. Puedes
+                            comparar su huella SHA-256 con la de abajo.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>¿Envía mis archivos a algún lado?</summary>
+                        <p>
+                            No. Moon Code no se conecta a internet y no pide cuenta. Los programas que abras en la
+                            terminal sí pueden hacerlo.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>¿Toca mi configuración de VSCode?</summary>
+                        <p>Solo la lee, la primera vez, para copiar la letra, el tema y los atajos.</p>
+                    </details>
+                    <details>
+                        <summary>¿Hay versión para Mac o Linux?</summary>
+                        <p>No. Por ahora es solo para Windows 10 u 11 de 64 bits.</p>
+                    </details>
+                    <details>
+                        <summary>¿Se actualiza solo?</summary>
+                        <p>
+                            Todavía no: las versiones nuevas se descargan de esta página y reemplazan al archivo
+                            anterior.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>¿Es de código abierto?</summary>
+                        <p>No. Es gratis, pero el código fuente es privado.</p>
+                    </details>
+                </div>
+            </section>
+
+            <section class="tramo descargar" id="descargar" data-nombre="Descargar">
+                <h2>Descarga Moon Code</h2>
+                <div class="cuerpo">
+                    <p class="acciones">
+                        <a
+                            class="boton boton--grande"
+                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/download/v0.1.1/MoonCode.exe"
+                            >Descargar MoonCode.exe</a
+                        >
+                        <span class="detalle">0.1.1 · 13 MB · Windows 10 u 11 de 64 bits</span>
+                    </p>
+                    <ol class="pasos">
+                        <li>Guarda el archivo donde quieras.</li>
+                        <li>
+                            Ábrelo. Si Windows muestra un aviso, elige «Más información» y «Ejecutar de todas formas».
+                        </li>
+                        <li>Abre una carpeta con <kbd>Ctrl</kbd> <kbd>K</kbd> <kbd>Ctrl</kbd> <kbd>O</kbd>.</li>
+                    </ol>
+                    <p class="huella">
+                        <span>SHA-256</span
+                        ><code id="huella">1399b2ab98962e599041cebca9c67e8286d82e3a09c4884a21fc95593b2001ba</code
+                        ><button type="button" class="chico" id="copiar" hidden>Copiar</button>
+                    </p>
+                    <p class="nota">
+                        <a href="https://github.com/Max-Power-7/moon-code-descargas/releases"
+                            >Todas las versiones en GitHub</a
+                        >
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="pie">
+            <p>Idea y desarrollo: <a href="https://portafolio-jean-paul.onrender.com/">Jean Paul Luna Flores</a></p>
+            <p>Hecho con Claude Code · Claude Opus 5.6, el editor y esta página. Letra: Recursive.</p>
+        </footer>
+
+        <div class="estado">
+            <button type="button" id="fase" title="Llenar la luna">
+                <svg viewBox="0 0 64 64" aria-hidden="true">
+                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                    <path id="fase-luz" class="tema__luz" /></svg
+                ><span id="fase-texto">Luna creciente</span>
+            </button>
+            <span class="estado__lugar" id="lugar">Inicio</span>
+            <span class="estado__aire"></span>
+            <button type="button" id="abrir-paleta">Comandos <kbd>Ctrl P</kbd></button>
+            <button type="button" id="dia-noche">Tema claro</button>
+            <button type="button" id="sonido" aria-pressed="true">Sonido</button>
+        </div>
+
+        <dialog class="paleta" id="paleta" aria-label="Comandos">
+            <input
+                type="text"
+                id="paleta-campo"
+                role="combobox"
+                aria-expanded="true"
+                aria-controls="paleta-lista"
+                aria-label="Buscar un comando"
+                placeholder="Escribe algunas letras: «clr» encuentra «Claro»"
+                autocomplete="off"
+                spellcheck="false" />
+            <ul id="paleta-lista" role="listbox" aria-label="Comandos"></ul>
+        </dialog>
+        <canvas class="vuelos" id="vuelos" aria-hidden="true"></canvas>
+        <p class="oculto" id="anuncio" role="status"></p>
+    </body>
+</html>
