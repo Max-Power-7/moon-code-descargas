@@ -97,12 +97,18 @@
         tramo.prepend(boton);
         tramo.plegar(false, true);
     }
-    /** Va a una sección y la abre si estaba plegada. */
+    /** Va a una sección o a una versión del historial, y abre lo que la esconda. */
     function irA(id) {
-        const tramo = document.getElementById(id);
+        const destino = document.getElementById(id);
+        const tramo = destino?.closest(".tramo");
         if (tramo?.classList.contains("plegado")) tramo.plegar(false);
-        (id === "contenido" ? document.body : tramo)?.scrollIntoView({ behavior: suave });
+        if (destino?.matches(".versiones > li")) {
+            destino.closest(".anteriores")?.setAttribute("open", "");
+            uno("details", destino).open = true;
+        }
+        (id === "contenido" ? document.body : destino)?.scrollIntoView({ behavior: suave });
     }
+    if (/^#v[\d-]+$/.test(location.hash)) irA(location.hash.slice(1));
     document.addEventListener("click", (e) => {
         const enlace = e.target.closest('a[href^="#"]:not(.saltar)');
         if (!enlace) return;

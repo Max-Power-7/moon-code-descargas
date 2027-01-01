@@ -39,14 +39,14 @@
             content="Editor de código gratis para Windows, escrito en Rust: varios cursores, 203 lenguajes, terminal y Git a la vista en un solo archivo. Versión temprana." />
         <meta name="twitter:image" content="https://max-power-7.github.io/moon-code-descargas/imagenes/og.jpg" />
         <link rel="preload" href="/moon-code-descargas/fuentes/recursive.woff2" as="font" type="font/woff2" crossorigin />
-        <link rel="stylesheet" href="/moon-code-descargas/temas.css?v=c82dad7b" />
-        <link rel="stylesheet" href="/moon-code-descargas/landing.css?v=c82dad7b" />
-        <script src="/moon-code-descargas/tema.js?v=c82dad7b"></script>
-        <script src="/moon-code-descargas/sonido.js?v=c82dad7b" defer></script>
-        <script src="/moon-code-descargas/editor.js?v=c82dad7b" defer></script>
-        <script src="/moon-code-descargas/landing.js?v=c82dad7b" defer></script>
-        <script src="/moon-code-descargas/luna.js?v=c82dad7b" defer></script>
-        <script src="/moon-code-descargas/vida.js?v=c82dad7b" defer></script>
+        <link rel="stylesheet" href="/moon-code-descargas/temas.css?v=8230585b" />
+        <link rel="stylesheet" href="/moon-code-descargas/landing.css?v=8230585b" />
+        <script src="/moon-code-descargas/tema.js?v=8230585b"></script>
+        <script src="/moon-code-descargas/sonido.js?v=8230585b" defer></script>
+        <script src="/moon-code-descargas/editor.js?v=8230585b" defer></script>
+        <script src="/moon-code-descargas/landing.js?v=8230585b" defer></script>
+        <script src="/moon-code-descargas/luna.js?v=8230585b" defer></script>
+        <script src="/moon-code-descargas/vida.js?v=8230585b" defer></script>
     </head>
     <body>
         <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -59,6 +59,7 @@
                 <a href="#temas">Temas</a>
                 <a href="#velocidad">Velocidad</a>
                 <a href="#falta">Qué falta</a>
+                <a href="#historial">Historial</a>
                 <a class="barra__bajar" href="#descargar">Descargar</a>
             </nav>
         </header>
@@ -81,7 +82,10 @@
                             href="https://github.com/Max-Power-7/moon-code-descargas/releases/download/v0.30.0/MoonCode.exe"
                             >Descargar para Windows</a
                         >
-                        <span class="detalle">Versión 0.30.0, temprana: <a href="#falta">mira lo que falta</a></span>
+                        <span class="detalle"
+                            >Versión 0.30.0, temprana: <a href="#falta">lo que falta</a> y
+                            <a href="#historial">lo que fue sumando</a></span
+                        >
                     </p>
                 </div>
                 <div class="hoja" id="hoja">
@@ -531,6 +535,779 @@ if (luna.llena) {
                     <p class="nota">
                         No están en el plan las extensiones de terceros, el trabajo remoto ni una IA propia.
                     </p>
+                </div>
+            </section>
+
+            <section class="tramo" id="historial" data-nombre="Historial">
+                <h2>Crece de a una versión</h2>
+                <div class="cuerpo">
+                    <p class="entrada">
+                        30 versiones desde el 24 de diciembre de 2026. Cada luna es una: la primera fue casi nueva, y la
+                        de hoy todavía no está llena.
+                    </p>
+                    <nav class="fases" aria-label="Ir a una versión">
+                        <a href="#v0-1-1" title="0.1.1: Luna nueva" aria-label="Versión 0.1.1"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A26.4 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-2-0" title="0.2.0: Formato al guardar" aria-label="Versión 0.2.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A24.7 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-3-0" title="0.3.0: Reemplazar en todos los archivos" aria-label="Versión 0.3.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A23.1 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-4-0" title="0.4.0: Git básico" aria-label="Versión 0.4.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A21.4 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-5-0" title="0.5.0: Errores a la vista" aria-label="Versión 0.5.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A19.8 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-6-0" title="0.6.0: Autocompletado" aria-label="Versión 0.6.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A18.1 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-7-0" title="0.7.0: Navegar por el código" aria-label="Versión 0.7.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A16.5 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-8-0" title="0.8.0: El mismo archivo en dos paneles" aria-label="Versión 0.8.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A14.8 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-9-0" title="0.9.0: Renombrar en todo el proyecto" aria-label="Versión 0.9.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A13.2 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-10-0" title="0.10.0: Python" aria-label="Versión 0.10.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A11.5 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-11-0" title="0.11.0: CSS y HTML" aria-label="Versión 0.11.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A9.8 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-12-0" title="0.12.0: Astro" aria-label="Versión 0.12.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A8.2 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-13-0" title="0.13.0: Corregir mientras comparas" aria-label="Versión 0.13.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A6.5 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-14-0" title="0.14.0: Los temas de VSCode" aria-label="Versión 0.14.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A4.9 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-15-0" title="0.15.0: La historia de tu repositorio" aria-label="Versión 0.15.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A3.2 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-16-0" title="0.16.0: La letra exacta que cambió" aria-label="Versión 0.16.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A1.6 30 0 0 1 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-17-0" title="0.17.0: Escribir con menos teclas" aria-label="Versión 0.17.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A0.1 30 0 0 0 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-18-0" title="0.18.0: Git en el editor" aria-label="Versión 0.18.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A1.7 30 0 0 0 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-19-0" title="0.19.0: Archivos, tareas y terminal" aria-label="Versión 0.19.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A3.4 30 0 0 0 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-20-0" title="0.20.0: Tipos, usos y colores a la vista" aria-label="Versión 0.20.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A5.0 30 0 0 0 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-21-0" title="0.21.0: Pestañas en grupos" aria-label="Versión 0.21.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A6.7 30 0 0 0 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-22-0" title="0.22.0: Ayudas para sitios web" aria-label="Versión 0.22.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A8.4 30 0 0 0 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-23-0" title="0.23.0: Todos tus repositorios" aria-label="Versión 0.23.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A10.0 30 0 0 0 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-24-0" title="0.24.0: Más lenguajes" aria-label="Versión 0.24.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A11.7 30 0 0 0 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-25-0" title="0.25.0: Depurador de Python" aria-label="Versión 0.25.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A13.3 30 0 0 0 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-26-0" title="0.26.0: Terminales y ventanas sueltas" aria-label="Versión 0.26.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A15.0 30 0 0 0 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-27-0" title="0.27.0: El proyecto entero" aria-label="Versión 0.27.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A16.6 30 0 0 0 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-28-0" title="0.28.0: Referencias para tu agente" aria-label="Versión 0.28.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A18.3 30 0 0 0 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-29-0" title="0.29.0: Prueba tu API sin salir" aria-label="Versión 0.29.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A19.9 30 0 0 0 32 2Z" class="tema__luz" /></svg></a
+                        ><a href="#v0-30-0" title="0.30.0: Resultados que se editan juntos" aria-label="Versión 0.30.0"
+                            ><svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A21.6 30 0 0 0 32 2Z" class="tema__luz" /></svg
+                        ></a>
+                    </nav>
+                    <h3>1 de enero de 2027 <small>5 versiones</small></h3>
+                    <ol class="versiones">
+                        <li id="v0-30-0">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A21.6 30 0 0 0 32 2Z" class="tema__luz" />
+                            </svg>
+                            <details open>
+                                <summary><b>0.30.0</b> Resultados que se editan juntos</summary>
+                                <ul>
+                                    <li>
+                                        Las líneas halladas en varios archivos se corrigen en una sola pestaña y se
+                                        guardan en cada uno.
+                                    </li>
+                                    <li>
+                                        El margen marca lo que ninguna prueba corrió: Python, Vitest, Jest, Node, Rust y
+                                        Flutter.
+                                    </li>
+                                    <li>Los CSV se ven como tabla y los diagramas de Mermaid, dibujados.</li>
+                                    <li>
+                                        Los parámetros ya no tienen el color de una variable, y las terminales vuelven
+                                        al reabrir el editor.
+                                    </li>
+                                </ul>
+                                <p>
+                                    <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.30.0"
+                                        >Notas completas de la 0.30.0</a
+                                    >
+                                </p>
+                            </details>
+                        </li>
+                        <li id="v0-29-0">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A19.9 30 0 0 0 32 2Z" class="tema__luz" />
+                            </svg>
+                            <details>
+                                <summary><b>0.29.0</b> Prueba tu API sin salir</summary>
+                                <ul>
+                                    <li>
+                                        Peticiones en archivos <code>.http</code>, con un clic en «▶ enviar» y la
+                                        respuesta al costado.
+                                    </li>
+                                    <li>Ortografía en español e inglés en comentarios y textos.</li>
+                                    <li>
+                                        Puntos de interrupción en tu sitio mientras usas la página, en Chrome o Edge.
+                                    </li>
+                                </ul>
+                                <p>
+                                    <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.29.0"
+                                        >Notas completas de la 0.29.0</a
+                                    >
+                                </p>
+                            </details>
+                        </li>
+                        <li id="v0-28-0">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A18.3 30 0 0 0 32 2Z" class="tema__luz" />
+                            </svg>
+                            <details>
+                                <summary><b>0.28.0</b> Referencias para tu agente</summary>
+                                <ul>
+                                    <li><code>Alt+K</code> le pasa a la terminal qué archivo y qué líneas elegiste.</li>
+                                    <li>
+                                        Marcadores que siguen a su línea y una lista con los <code>TODO</code> del
+                                        proyecto.
+                                    </li>
+                                    <li>Quién llama a cada función, en un árbol.</li>
+                                </ul>
+                                <p>
+                                    <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.28.0"
+                                        >Notas completas de la 0.28.0</a
+                                    >
+                                </p>
+                            </details>
+                        </li>
+                        <li id="v0-27-0">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A16.6 30 0 0 0 32 2Z" class="tema__luz" />
+                            </svg>
+                            <details>
+                                <summary><b>0.27.0</b> El proyecto entero</summary>
+                                <ul>
+                                    <li>La lista de problemas incluye los archivos cerrados.</li>
+                                    <li>
+                                        El JavaScript dentro de una página tiene errores, sugerencias e ir a la
+                                        definición.
+                                    </li>
+                                    <li>
+                                        Depurador de Node, y los mensajes más comunes de CSS, HTML, ESLint y Rust en
+                                        español.
+                                    </li>
+                                    <li>Plantillas de Jinja y Handlebars, y los entornos de Poetry, pipenv y conda.</li>
+                                </ul>
+                                <p>
+                                    <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.27.0"
+                                        >Notas completas de la 0.27.0</a
+                                    >
+                                </p>
+                            </details>
+                        </li>
+                        <li id="v0-26-0">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A15.0 30 0 0 0 32 2Z" class="tema__luz" />
+                            </svg>
+                            <details>
+                                <summary><b>0.26.0</b> Terminales y ventanas sueltas</summary>
+                                <ul>
+                                    <li>Las terminales se acomodan arrastrándolas, sea cual sea su shell.</li>
+                                    <li>
+                                        Un archivo que se suelta fuera de la ventana se abre en otra, con lo que no se
+                                        guardó.
+                                    </li>
+                                </ul>
+                                <p>
+                                    <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.26.0"
+                                        >Notas completas de la 0.26.0</a
+                                    >
+                                </p>
+                            </details>
+                        </li>
+                    </ol>
+                    <h3>31 de diciembre de 2026 <small>4 versiones</small></h3>
+                    <ol class="versiones">
+                        <li id="v0-25-0">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A13.3 30 0 0 0 32 2Z" class="tema__luz" />
+                            </svg>
+                            <details>
+                                <summary><b>0.25.0</b> Depurador de Python</summary>
+                                <ul>
+                                    <li>Puntos de interrupción, paso a paso, variables y pila.</li>
+                                    <li>«▶ probar» al lado de cada prueba, con cómo terminó.</li>
+                                    <li>Tareas que preguntan un dato o corren después de otras.</li>
+                                </ul>
+                                <p>
+                                    <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.25.0"
+                                        >Notas completas de la 0.25.0</a
+                                    >
+                                </p>
+                            </details>
+                        </li>
+                        <li id="v0-24-0">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A11.7 30 0 0 0 32 2Z" class="tema__luz" />
+                            </svg>
+                            <details>
+                                <summary><b>0.24.0</b> Más lenguajes</summary>
+                                <ul>
+                                    <li>Angular, Prisma y Dart, con errores y sugerencias.</li>
+                                    <li>ESLint y avisos de HTML mal formado.</li>
+                                    <li>
+                                        Formato con Black, Ruff, rustfmt y dart format, según lo que use el proyecto.
+                                    </li>
+                                </ul>
+                                <p>
+                                    <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.24.0"
+                                        >Notas completas de la 0.24.0</a
+                                    >
+                                </p>
+                            </details>
+                        </li>
+                        <li id="v0-23-0">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A10.0 30 0 0 0 32 2Z" class="tema__luz" />
+                            </svg>
+                            <details>
+                                <summary><b>0.23.0</b> Todos tus repositorios</summary>
+                                <ul>
+                                    <li>Una lista con la rama y lo pendiente de cada uno.</li>
+                                    <li>Conflictos en tres partes, con el resultado editable.</li>
+                                    <li>Reordenar y unir commits sin subir, y ver qué cambia antes de renombrar.</li>
+                                </ul>
+                                <p>
+                                    <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.23.0"
+                                        >Notas completas de la 0.23.0</a
+                                    >
+                                </p>
+                            </details>
+                        </li>
+                        <li id="v0-22-0">
+                            <svg viewBox="0 0 64 64" aria-hidden="true">
+                                <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                <path d="M32 2A30 30 0 0 0 32 62A8.4 30 0 0 0 32 2Z" class="tema__luz" />
+                            </svg>
+                            <details>
+                                <summary><b>0.22.0</b> Ayudas para sitios web</summary>
+                                <ul>
+                                    <li>La última versión de cada dependencia, que un clic escribe.</li>
+                                    <li>De una clase del HTML a su regla en el CSS.</li>
+                                    <li>Tu sitio en el navegador, que se actualiza al guardar.</li>
+                                </ul>
+                                <p>
+                                    <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.22.0"
+                                        >Notas completas de la 0.22.0</a
+                                    >
+                                </p>
+                            </details>
+                        </li>
+                    </ol>
+                    <details class="anteriores">
+                        <summary>Ver las 21 anteriores</summary>
+                        <h3>30 de diciembre de 2026 <small>5 versiones</small></h3>
+                        <ol class="versiones">
+                            <li id="v0-21-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A6.7 30 0 0 0 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.21.0</b> Pestañas en grupos</summary>
+                                    <ul>
+                                        <li>Grupos con nombre y color, y varias pestañas elegidas a la vez.</li>
+                                        <li>Los atajos avisan si las teclas ya están en uso.</li>
+                                        <li>Los ajustes se llevan a otra PC en un archivo.</li>
+                                    </ul>
+                                    <p>
+                                        <a
+                                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.21.0"
+                                            >Notas completas de la 0.21.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-20-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A5.0 30 0 0 0 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.20.0</b> Tipos, usos y colores a la vista</summary>
+                                    <ul>
+                                        <li>
+                                            Tipos y nombres de parámetros entre las letras, y cuántas veces se usa cada
+                                            función.
+                                        </li>
+                                        <li>Selector de color con <code>Ctrl</code> + clic.</li>
+                                        <li>Plegar importaciones, comentarios y títulos de Markdown.</li>
+                                    </ul>
+                                    <p>
+                                        <a
+                                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.20.0"
+                                            >Notas completas de la 0.20.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-19-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A3.4 30 0 0 0 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.19.0</b> Archivos, tareas y terminal</summary>
+                                    <ul>
+                                        <li>Varios archivos del árbol a la vez: mover, cortar, copiar y pegar.</li>
+                                        <li>Comparar dos archivos, o uno con sus versiones anteriores.</li>
+                                        <li>Tareas de npm, pnpm, yarn, bun y Cargo.</li>
+                                        <li>El editor avisa cuando hay una versión nueva y la instala si aceptas.</li>
+                                    </ul>
+                                    <p>
+                                        <a
+                                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.19.0"
+                                            >Notas completas de la 0.19.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-18-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A1.7 30 0 0 0 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.18.0</b> Git en el editor</summary>
+                                    <ul>
+                                        <li>Conflictos que se resuelven con un botón en el propio archivo.</li>
+                                        <li>Preparar o devolver solo las líneas elegidas.</li>
+                                        <li>Todos los archivos de un commit en una pestaña.</li>
+                                    </ul>
+                                    <p>
+                                        <a
+                                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.18.0"
+                                            >Notas completas de la 0.18.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-17-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A0.1 30 0 0 0 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.17.0</b> Escribir con menos teclas</summary>
+                                    <ul>
+                                        <li>
+                                            Fragmentos y Emmet con <code>Tab</code>, y etiquetas que se cierran solas.
+                                        </li>
+                                        <li>Arreglos rápidos con <code>Ctrl+.</code> e importaciones en orden.</li>
+                                        <li>Símbolos, esquema y ayuda de parámetros.</li>
+                                    </ul>
+                                    <p>
+                                        <a
+                                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.17.0"
+                                            >Notas completas de la 0.17.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                        </ol>
+                        <h3>29 de diciembre de 2026 <small>2 versiones</small></h3>
+                        <ol class="versiones">
+                            <li id="v0-16-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A1.6 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.16.0</b> La letra exacta que cambió</summary>
+                                    <ul>
+                                        <li>
+                                            Las diferencias remarcan cada palabra o letra, también en líneas de miles de
+                                            letras.
+                                        </li>
+                                        <li><code>Ctrl+F</code> busca en el antes y el después a la vez.</li>
+                                    </ul>
+                                    <p>
+                                        <a
+                                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.16.0"
+                                            >Notas completas de la 0.16.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-15-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A3.2 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.15.0</b> La historia de tu repositorio</summary>
+                                    <ul>
+                                        <li>Quién escribió cada línea, y cada commit con el antes y el después.</li>
+                                        <li>Gráfico de ramas y comparación entre dos puntos cualesquiera.</li>
+                                        <li>Cada proyecto puede tener su propio tema.</li>
+                                    </ul>
+                                    <p>
+                                        <a
+                                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.15.0"
+                                            >Notas completas de la 0.15.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                        </ol>
+                        <h3>25 de diciembre de 2026 <small>5 versiones</small></h3>
+                        <ol class="versiones">
+                            <li id="v0-14-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A4.9 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.14.0</b> Los temas de VSCode</summary>
+                                    <ul>
+                                        <li>31 temas más, y los que tengas en tus otros editores.</li>
+                                        <li>Los 1.261 iconos de Material Icon Theme.</li>
+                                    </ul>
+                                    <p>
+                                        <a
+                                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.14.0"
+                                            >Notas completas de la 0.14.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-13-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A6.5 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.13.0</b> Corregir mientras comparas</summary>
+                                    <ul>
+                                        <li>El lado derecho de las diferencias es un editor completo.</li>
+                                        <li>El editor dice qué le falta a tu PC y dónde conseguirlo.</li>
+                                        <li>Rust, con el <code>rust-analyzer</code> que tengas instalado.</li>
+                                    </ul>
+                                    <p>
+                                        <a
+                                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.13.0"
+                                            >Notas completas de la 0.13.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-12-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A8.2 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.12.0</b> Astro</summary>
+                                    <ul>
+                                        <li>
+                                            Errores, sugerencias e ir a la definición en los archivos
+                                            <code>.astro</code>.
+                                        </li>
+                                    </ul>
+                                    <p>
+                                        <a
+                                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.12.0"
+                                            >Notas completas de la 0.12.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-11-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A9.8 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.11.0</b> CSS y HTML</summary>
+                                    <ul>
+                                        <li>CSS, SCSS, Less y HTML se analizan mientras escribes.</li>
+                                        <li>La lista de sugerencias es más liviana.</li>
+                                    </ul>
+                                    <p>
+                                        <a
+                                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.11.0"
+                                            >Notas completas de la 0.11.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-10-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A11.5 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.10.0</b> Python</summary>
+                                    <ul>
+                                        <li>
+                                            Errores en español, autocompletado, definiciones y renombrar, con el entorno
+                                            virtual del proyecto.
+                                        </li>
+                                    </ul>
+                                    <p>
+                                        <a
+                                            href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.10.0"
+                                            >Notas completas de la 0.10.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                        </ol>
+                        <h3>24 de diciembre de 2026 <small>9 versiones</small></h3>
+                        <ol class="versiones">
+                            <li id="v0-9-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A13.2 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.9.0</b> Renombrar en todo el proyecto</summary>
+                                    <ul>
+                                        <li>
+                                            <code>F2</code> cambia un nombre en todos los archivos que lo usan, en
+                                            TypeScript y JavaScript.
+                                        </li>
+                                        <li>Arreglos al dividir paneles y al cerrar listas.</li>
+                                    </ul>
+                                    <p>
+                                        <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.9.0"
+                                            >Notas completas de la 0.9.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-8-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A14.8 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.8.0</b> El mismo archivo en dos paneles</summary>
+                                    <ul>
+                                        <li>Lo que escribes en uno aparece en el otro, cada uno con su cursor.</li>
+                                    </ul>
+                                    <p>
+                                        <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.8.0"
+                                            >Notas completas de la 0.8.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-7-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A16.5 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.7.0</b> Navegar por el código</summary>
+                                    <ul>
+                                        <li>Ir a la definición y a las referencias, y volver.</li>
+                                        <li>La terminal toma el tema y el shell de Termita.</li>
+                                        <li>
+                                            Los atajos caen en las mismas teclas que en VSCode, con cualquier teclado.
+                                        </li>
+                                    </ul>
+                                    <p>
+                                        <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.7.0"
+                                            >Notas completas de la 0.7.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-6-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A18.1 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.6.0</b> Autocompletado</summary>
+                                    <ul>
+                                        <li>
+                                            Sugerencias en TypeScript y JavaScript, que agregan solas la importación.
+                                        </li>
+                                    </ul>
+                                    <p>
+                                        <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.6.0"
+                                            >Notas completas de la 0.6.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-5-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A19.8 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.5.0</b> Errores a la vista</summary>
+                                    <ul>
+                                        <li>
+                                            TypeScript y JavaScript se revisan mientras escribes, con el mensaje al
+                                            final de la línea.
+                                        </li>
+                                    </ul>
+                                    <p>
+                                        <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.5.0"
+                                            >Notas completas de la 0.5.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-4-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A21.4 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.4.0</b> Git básico</summary>
+                                    <ul>
+                                        <li>Diferencias, preparar por bloques, confirmar, ramas y stashes.</li>
+                                    </ul>
+                                    <p>
+                                        <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.4.0"
+                                            >Notas completas de la 0.4.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-3-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A23.1 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.3.0</b> Reemplazar en todos los archivos</summary>
+                                    <ul>
+                                        <li>Cada resultado muestra cómo quedaría, y todo se deshace junto.</li>
+                                    </ul>
+                                    <p>
+                                        <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.3.0"
+                                            >Notas completas de la 0.3.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-2-0">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A24.7 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.2.0</b> Formato al guardar</summary>
+                                    <ul>
+                                        <li>
+                                            Prettier, con la configuración de cada proyecto, y autopep8 para Python.
+                                        </li>
+                                    </ul>
+                                    <p>
+                                        <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.2.0"
+                                            >Notas completas de la 0.2.0</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                            <li id="v0-1-1">
+                                <svg viewBox="0 0 64 64" aria-hidden="true">
+                                    <circle cx="32" cy="32" r="30" class="tema__sombra" />
+                                    <path d="M32 2A30 30 0 0 0 32 62A26.4 30 0 0 1 32 2Z" class="tema__luz" />
+                                </svg>
+                                <details>
+                                    <summary><b>0.1.1</b> Luna nueva</summary>
+                                    <ul>
+                                        <li>
+                                            La primera versión pública: varios cursores, 203 lenguajes, 20 temas,
+                                            búsqueda, paneles y terminal.
+                                        </li>
+                                    </ul>
+                                    <p>
+                                        <a href="https://github.com/Max-Power-7/moon-code-descargas/releases/tag/v0.1.1"
+                                            >Notas completas de la 0.1.1</a
+                                        >
+                                    </p>
+                                </details>
+                            </li>
+                        </ol>
+                    </details>
                 </div>
             </section>
 

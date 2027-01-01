@@ -658,6 +658,86 @@ thead th:nth-child(4) {
     color: var(--acento);
 }
 
+/* Historial: una luna por versión, unidas como los commits de una rama */
+.fases {
+    margin: var(--l) 0;
+    max-width: 900px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.fases a {
+    padding: 8px;
+}
+.fases svg,
+.versiones svg {
+    display: block;
+    width: 28px;
+    transition: transform 0.35s cubic-bezier(0.3, 1.8, 0.5, 1);
+}
+.fases a:hover svg,
+.versiones li:hover > svg {
+    transform: rotate(-28deg) scale(1.25);
+}
+#historial h3 {
+    margin: var(--l) 0 16px;
+}
+#historial h3 small {
+    margin-left: 12px;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--tenue);
+}
+.versiones {
+    list-style: none;
+    padding: 0;
+    max-width: 900px;
+}
+.versiones > li {
+    position: relative;
+    padding-left: 56px;
+    scroll-margin-top: 88px;
+}
+.versiones > li > svg {
+    position: absolute;
+    left: 0;
+    top: 12px;
+}
+.versiones > li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: 13px;
+    top: 46px;
+    bottom: -6px;
+    width: 2px;
+    background: var(--linea);
+}
+.versiones summary {
+    padding: 10px 0;
+}
+.versiones summary b {
+    color: var(--acento);
+    font-variation-settings: var(--mono);
+    margin: 0 10px 0 4px;
+}
+.versiones ul {
+    padding: 0 0 8px 24px;
+    max-width: 42em;
+}
+.versiones ul li::marker {
+    color: var(--tenue);
+}
+.versiones li:target summary {
+    color: var(--brillante);
+}
+.anteriores {
+    max-width: none;
+    border: 0;
+    margin-top: var(--l);
+}
+.anteriores > summary {
+    color: var(--acento);
+}
+
 /* Preguntas y descarga */
 details {
     max-width: 860px;
@@ -833,6 +913,14 @@ mark {
     }
     .lema {
         max-width: 20em;
+    }
+}
+
+/* Ventana angosta: el menú entero en una línea */
+@media (max-width: 880px) {
+    .barra nav a {
+        padding: 0 7px;
+        font-size: 15px;
     }
 }
 
